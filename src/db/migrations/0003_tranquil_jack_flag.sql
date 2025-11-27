@@ -1,0 +1,1 @@
+ALTER TABLE "audio_chuncks" RENAME COLUMN "embedding" TO "embeddings";

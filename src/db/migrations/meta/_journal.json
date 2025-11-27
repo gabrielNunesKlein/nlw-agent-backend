@@ -15,6 +15,20 @@
       "when": 1763664808795,
       "tag": "0001_chief_microbe",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1763822598575,
+      "tag": "0002_clean_ogun",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1763822714046,
+      "tag": "0003_tranquil_jack_flag",
+      "breakpoints": true
     }
   ]
 }
